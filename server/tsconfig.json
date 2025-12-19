@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es2017",
+    "outDir": "./dist",
+    "allowJs": true,  // Фикс: включает JS-файлы
+    "checkJs": true,  // Проверяет JS на ошибки
+    "noEmit": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true
+  },
+  "include": ["src/**/*"],  // Включает все файлы в src
+  "exclude": ["node_modules", "**/*.spec.js"]
+}

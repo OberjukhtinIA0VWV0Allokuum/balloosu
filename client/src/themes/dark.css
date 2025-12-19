@@ -1,0 +1,7 @@
+:root {
+    --bg-color: #333333;
+    --panel-color: #444444;
+    --text-color: #ffffff;
+    --button-color: #0056b3;
+    --gradient: linear-gradient(to right, #333, #555);
+  }

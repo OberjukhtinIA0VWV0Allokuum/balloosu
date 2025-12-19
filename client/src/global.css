@@ -1,0 +1,45 @@
+:root {
+    --bg-color: #fff;
+    --text-color: #000;
+    --panel-color: #eee;
+    --button-color: #007bff;
+    /* Define all vars for themes */
+  }
+  
+  .theme-dark {
+    --bg-color: #333;
+    --text-color: #fff;
+    --panel-color: #444;
+    --button-color: #0056b3;
+  }
+  
+  /* Rectangular designs, shadows, gradients */
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  
+  /* Animations */
+  .fade {
+    animation: fade 0.5s;
+  }
+  @keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  .spin {
+    animation: spin 1s linear infinite;
+  }
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  
+  /* No rounds */
+  button, div {
+    border-radius: 0;
+  }
